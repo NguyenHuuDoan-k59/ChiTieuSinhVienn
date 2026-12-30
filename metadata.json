@@ -1,0 +1,6 @@
+{
+  "name": "Chi Tiêu Sinh Viên",
+  "description": "Ứng dụng quản lý thu chi cá nhân cho sinh viên, lưu trữ cục bộ bằng Room, giao diện Material 3 tiếng Việt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

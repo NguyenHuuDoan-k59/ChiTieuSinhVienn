@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Chi Tiêu Sinh Viên</string>
+
+    <!-- Navigation -->
+    <string name="nav_overview">Tổng quan</string>
+    <string name="nav_transactions">Giao dịch</string>
+    <string name="nav_stats">Thống kê</string>
+
+    <!-- Overview & Balance -->
+    <string name="balance_card_title">Số dư tháng %1$s</string>
+    <string name="total_income">Tổng thu</string>
+    <string name="total_expense">Tổng chi</string>
+    <string name="recent_transactions">Giao dịch gần đây</string>
+    <string name="see_all">Xem tất cả</string>
+    <string name="previous_month">Tháng trước</string>
+    <string name="next_month">Tháng sau</string>
+    <string name="current_month_badge">Tháng này</string>
+
+    <!-- Categories -->
+    <string name="category_food">Ăn uống</string>
+    <string name="category_transport">Đi lại</string>
+    <string name="category_study">Học tập</string>
+    <string name="category_entertainment">Giải trí</string>
+    <string name="category_other">Khác</string>
+
+    <!-- Transaction Types -->
+    <string name="type_expense">Chi tiêu</string>
+    <string name="type_income">Thu nhập</string>
+    <string name="filter_all">Tất cả</string>
+
+    <!-- Form / Add & Edit -->
+    <string name="add_transaction">Thêm giao dịch</string>
+    <string name="edit_transaction">Sửa giao dịch</string>
+    <string name="amount_label">Số tiền (đ)</string>
+    <string name="amount_placeholder">Ví dụ: 35000</string>
+    <string name="category_label">Danh mục</string>
+    <string name="note_label">Ghi chú</string>
+    <string name="note_placeholder">Ví dụ: Cơm trưa căng tin...</string>
+    <string name="date_label">Ngày giao dịch</string>
+    <string name="choose_date">Chọn ngày</string>
+    <string name="save_transaction">Lưu giao dịch</string>
+    <string name="update_transaction">Cập nhật</string>
+    <string name="cancel">Hủy</string>
+    <string name="close">Đóng</string>
+    <string name="confirm">Xác nhận</string>
+
+    <!-- Validation -->
+    <string name="error_amount_required">Vui lòng nhập số tiền.</string>
+    <string name="error_amount_invalid">Số tiền không hợp lệ.</string>
+    <string name="error_amount_positive">Số tiền phải lớn hơn 0.</string>
+
+    <!-- Delete confirmation -->
+    <string name="delete_confirm_title">Xóa giao dịch?</string>
+    <string name="delete_confirm_message">Bạn có chắc muốn xóa giao dịch \"%1$s\" (%2$s)? Thao tác này không thể hoàn tác.</string>
+    <string name="delete_action">Xóa</string>
+    <string name="edit_action">Sửa</string>
+
+    <!-- Empty states -->
+    <string name="empty_transactions_title">Chưa có giao dịch nào</string>
+    <string name="empty_transactions_subtitle">Nhấn nút + để ghi lại khoản thu hoặc chi đầu tiên trong tháng này.</string>
+    <string name="empty_filter_title">Không tìm thấy giao dịch</string>
+    <string name="empty_filter_subtitle">Thử đổi bộ lọc hoặc chọn tháng khác để xem dữ liệu.</string>
+    <string name="empty_stats_title">Chưa có chi tiêu để thống kê</string>
+    <string name="empty_stats_subtitle">Khi bạn thêm khoản chi tiêu trong tháng, biểu đồ phân bổ theo danh mục sẽ hiện tại đây.</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Thống kê chi tiêu</string>
+    <string name="stats_total_label">Tổng chi tháng</string>
+    <string name="stats_breakdown_title">Chi tiết theo danh mục</string>
+    <string name="stats_transaction_count">%1$d giao dịch</string>
+    <string name="stats_income_ratio">Tỷ lệ tiết kiệm tháng</string>
+    <string name="stats_no_income_note">Chưa có khoản thu trong tháng này</string>
+    <string name="stats_top_category">Chi nhiều nhất: %1$s</string>
+
+    <!-- Search -->
+    <string name="search_hint">Tìm ghi chú hoặc danh mục...</string>
+    <string name="clear_search">Xóa tìm kiếm</string>
+
+    <!-- Snackbars -->
+    <string name="msg_added">Đã thêm giao dịch</string>
+    <string name="msg_updated">Đã cập nhật giao dịch</string>
+    <string name="msg_deleted">Đã xóa giao dịch</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_empty_illustration">Minh họa sổ tay chi tiêu sinh viên</string>
+    <string name="cd_app_logo">Biểu tượng Chi Tiêu Sinh Viên</string>
+    <string name="cd_back">Quay lại</string>
+</resources>
