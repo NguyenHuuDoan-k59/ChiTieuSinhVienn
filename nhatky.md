@@ -18,7 +18,7 @@ Chức năng:
 Lưu dữ liệu trên máy bằng Room. Không đăng nhập, không Firebase, không gọi API.
 Kiểm tra dữ liệu nhập: số tiền phải lớn hơn 0.
 Tạo README.md gồm tên app, ý tưởng, chức năng chính,
-tác giả: Nguyễn Hữu Doan, MSSV K235480106008, lớp 59KMT.
+tác giả: Nguyễn Hữu Doan, MSSV K235480106008, lớp K59KTP.K01.
 ```
 
 <img src="images/01-y-tuong-prompt.png" width="600">
