@@ -21,28 +21,34 @@ Tạo README.md gồm tên app, ý tưởng, chức năng chính,
 tác giả: Nguyễn Hữu Doan, MSSV K235480106008, lớp K59KTP.K01.
 ```
 
-<img src="images/01-y-tuong-prompt.png" width="600">
+<img width="911" height="822" alt="{70F72965-8EA4-469A-B841-9713E1D27433}" src="https://github.com/user-attachments/assets/864243ec-4dfc-4573-a374-e08bad320aec" />
+
 
 ## 2. Sinh mã nguồn bằng Google AI Studio
 
 Em dán prompt vào Google AI Studio để sinh mã nguồn dự án Android và chạy xem trước trên máy ảo của AI Studio.
 
-<img src="images/02-aistudio-sinh-code.png" width="600">
+<img width="1918" height="884" alt="{E17FDAD4-0757-411F-9B00-7C3878154CE8}" src="https://github.com/user-attachments/assets/5da24987-13c9-4368-9fc5-e7b745e7264f" />
+
 
 ## 3. Đưa mã nguồn lên GitHub
 
-Em đưa mã nguồn lên repository: [dán link repo của bạn]
+Em đưa mã nguồn lên repository: https://github.com/NguyenHuuDoan-k59/ChiTieuSinhVienn
 
-<img src="images/03-push-github.png" width="600">
+<img width="1920" height="1080" alt="{30FA0FFD-7EEE-4955-93F9-D6D7D24F29F1}" src="https://github.com/user-attachments/assets/9ecab745-824a-42c1-8787-ef05fa2e695f" />
+
 
 ## 4. Biên dịch trong Android Studio
 
-Em mở dự án trong Android Studio và chờ Gradle Sync. Em xóa dòng `signingConfig = signingConfigs.getByName("debugConfig")` trong `app/build.gradle.kts` vì dự án tải về không có file `debug.keystore`. Gradle build hoàn tất sau khoảng 3 phút 27 giây.
+Em clone repo từ GitHub về Android Studio, chờ Gradle Sync và xuất file APK thành công.
+<img width="383" height="308" alt="{77C362FA-6C34-45F0-9CA3-72EB9FE8EE91}" src="https://github.com/user-attachments/assets/03453161-23ea-436e-91e7-473f08fa0ad4" />
+<img width="343" height="701" alt="{771D5182-3820-498B-BAFD-33060DD692BB}" src="https://github.com/user-attachments/assets/7e34013d-0c42-4de6-a294-e2338cf07752" />
 
-<img src="images/04-android-studio-build.png" width="600">
+
 
 ## 5. Chạy thử ứng dụng
 
-Lần chạy đầu báo lỗi "Device is offline" do máy ảo chưa sẵn sàng. [Ghi cách bạn đã sửa và kết quả chạy, trên máy ảo hay LDPlayer]
+Ứng dụng chạy mượt trên máy ảo Medium Phone API 37.0
 
-<img src="images/05-app-chay-tren-dien-thoai.png" width="600">
+<img width="1920" height="1080" alt="{2B90F8A6-4F3C-4081-92E0-5EC6E0AEECB0}" src="https://github.com/user-attachments/assets/38db4813-2ad0-4ede-99fd-b3cbad007f08" />
+
