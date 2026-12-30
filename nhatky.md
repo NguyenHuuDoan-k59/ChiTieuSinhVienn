@@ -7,7 +7,6 @@ Sinh viên: Nguyễn Hữu Doan - K235480106008 - Lớp K59KTP.K01
 - Ứng dụng Android giúp sinh viên ghi lại thu chi hằng ngày, chạy hoàn toàn offline, viết bằng Kotlin và Jetpack Compose.
 - Thêm, sửa, xóa giao dịch; xem tổng thu, tổng chi, số dư theo tháng; thống kê chi tiêu theo danh mục.
 
-Em đưa đề bài cho Claude và được gợi ý ý tưởng cùng prompt dưới đây:
 
 ```
 Tạo ứng dụng Android "Chi Tiêu Sinh Viên" bằng Kotlin và Jetpack Compose, giao diện tiếng Việt, Material 3.
